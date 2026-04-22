@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+  The root XAML file for the application.  This file defines a resource
+  dictionary that can be used to store application‑wide styles, colors,
+  converters, etc.  For this assignment the resource dictionary is kept
+  intentionally simple.
+-->
+<Application
+    x:Class="BmiCalculator.App"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <Application.Resources>
+        <!-- Application resource dictionary -->
+    </Application.Resources>
+</Application>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+  Page 3: Resources Page
+
+  Presents a list of external resources to help users learn more about
+  BMI and healthy lifestyles.  Each button opens a web page when tapped.
+  A final button returns the user to the previous page.
+-->
+<ContentPage
+    x:Class="BmiCalculator.ResourcesPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Resources">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <Label Text="BMI Resources" FontSize="24" HorizontalOptions="Center" />
+            <Button Text="1. BMI Information (CDC)" Clicked="OnResource1Clicked" />
+            <Button Text="2. BMI Categories (WHO)" Clicked="OnResource2Clicked" />
+            <Button Text="3. Healthy Weight (Mayo Clinic)" Clicked="OnResource3Clicked" />
+            <Button Text="4. BMI and Health (NHS)" Clicked="OnResource4Clicked" />
+            <Button Text="5. BMI Calculation Explanation (Harvard)" Clicked="OnResource5Clicked" />
+            <Button Text="Go Back" Clicked="OnGoBackClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

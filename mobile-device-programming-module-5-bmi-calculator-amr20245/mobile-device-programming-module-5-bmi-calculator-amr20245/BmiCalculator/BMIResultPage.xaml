@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+  Page 2: BMI Calculation Page
+
+  This page displays the calculated Body Mass Index (BMI) and a textual
+  classification based on the user's weight and height.  Buttons allow the
+  user to navigate to a resources page to learn more, or to return to the
+  previous page.
+-->
+<ContentPage
+    x:Class="BmiCalculator.BMIResultPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="BMI Result">
+
+    <VerticalStackLayout Padding="20" Spacing="20">
+        <Label x:Name="BMIValueLabel"
+               FontSize="28"
+               HorizontalOptions="Center"
+               HorizontalTextAlignment="Center" />
+        <Label x:Name="ClassificationLabel"
+               FontSize="20"
+               HorizontalOptions="Center"
+               HorizontalTextAlignment="Center" />
+        <Button Text="Learn More" Clicked="OnLearnMoreClicked" />
+        <Button Text="Go Back" Clicked="OnGoBackClicked" />
+    </VerticalStackLayout>
+</ContentPage>

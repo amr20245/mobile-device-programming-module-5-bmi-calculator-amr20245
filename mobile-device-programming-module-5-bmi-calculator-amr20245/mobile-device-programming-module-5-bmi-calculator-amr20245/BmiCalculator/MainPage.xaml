@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+  Page 1: User Input Page
+
+  This page allows the user to input their weight and height using sliders
+  and to select a gender by tapping an image.  A button at the bottom
+  navigates to the BMI calculation page.
+-->
+<ContentPage
+    x:Class="BmiCalculator.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="BMI Calculator">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+            <Label Text="BMI Calculator" FontSize="32" HorizontalOptions="Center" />
+
+            <!-- Weight input -->
+            <Label x:Name="WeightLabel" Text="Weight: 90 lbs" FontSize="16" />
+            <Slider x:Name="WeightSlider"
+                    Minimum="0"
+                    Maximum="300"
+                    Value="90"
+                    ValueChanged="WeightSlider_ValueChanged" />
+
+            <!-- Height input -->
+            <Label x:Name="HeightLabel" Text="Height: 50 in" FontSize="16" />
+            <Slider x:Name="HeightSlider"
+                    Minimum="0"
+                    Maximum="100"
+                    Value="50"
+                    ValueChanged="HeightSlider_ValueChanged" />
+
+            <!-- Gender selection -->
+            <Label Text="Select Gender" FontSize="16" HorizontalOptions="Center" />
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="20" HorizontalOptions="Center">
+                <Frame x:Name="MaleFrame" Padding="5" BorderColor="Transparent" CornerRadius="10">
+                    <Image Source="male_icon.png" HeightRequest="100" WidthRequest="100">
+                        <Image.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnMaleTapped" />
+                        </Image.GestureRecognizers>
+                    </Image>
+                </Frame>
+                <Frame x:Name="FemaleFrame" Padding="5" BorderColor="Transparent" CornerRadius="10" Grid.Column="1">
+                    <Image Source="female_icon.png" HeightRequest="100" WidthRequest="100">
+                        <Image.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnFemaleTapped" />
+                        </Image.GestureRecognizers>
+                    </Image>
+                </Frame>
+            </Grid>
+
+            <!-- Calculate button -->
+            <Button Text="Calculate BMI" Clicked="OnCalculateClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
